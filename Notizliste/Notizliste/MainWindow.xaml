@@ -6,7 +6,12 @@
         xmlns:local="clr-namespace:Notizliste"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <Grid>
+    <StackPanel Margin="16">
+        <Label Content="Neue Notiz"/>
+        <TextBox x:Name="TxtEingabe"/>
+        <Button Content="Hinzufügen" Click="Button_Click"/>
+        <Label Content="Notizen"/>
+        <ListBox x:Name="LstNotizen" Height="150"/>
 
-    </Grid>
+    </StackPanel>
 </Window>

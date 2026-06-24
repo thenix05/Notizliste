@@ -20,5 +20,16 @@ namespace Notizliste
         {
             InitializeComponent();
         }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            string text = TxtEingabe.Text.Trim();
+            if (string.IsNullOrEmpty(text))
+            {
+                return;
+            }
+            LstNotizen.Items.Add(text);
+            TxtEingabe.Clear();
+        }
     }
 }
